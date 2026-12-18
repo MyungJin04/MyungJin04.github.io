@@ -225,6 +225,8 @@ exclude:
   - package.json
   - package-lock.json
   - _pages/about_einstein.md
+  - _pages/research-notes/
+  - assets/img/research/nvidia-av/
   - purgecss.config.js
   - README.md
   - readme_preview/
